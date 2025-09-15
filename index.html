@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script defer src="./app.js"></script>
+</head>
+
+<body class="bg-[#212529]">
+  <div class="container mx-auto pt-[150px]">
+    <img class="mx-auto" src="./pokemon.png" alt="pakemon" />
+
+    <form class="flex gap-[20px] justify-center pt-[50px]">
+      <input id="searchInput" class="border-[2px] border-white text-white px-[12px] py-[8px] w-[300px] rounded-[10px]"
+        type="text" placeholder="Search Pokemon with his name" />
+      <select class="border-[2px] border-white text-white bg-[#212529] px-[12px] py-[8px] rounded-[10px]">
+        <option>Grass</option>
+        <option>Water</option>
+        <option>Fire</option>
+      </select>
+      <select class="border-[2px] border-white text-white bg-[#212529] px-[12px] py-[8px] rounded-[10px]">
+        <option>Grass</option>
+        <option>Water</option>
+        <option>Fire</option>
+      </select>
+      <button class="px-[12px] py-[8px] bg-[#198754] text-white w-[100px] rounded-[10px]">
+        SEARCH
+      </button>
+    </form>
+
+    <div id="box" class="flex flex-wrap gap-[40px] justify-center mt-[100px]"></div>
+
+    <input type="text" />
+  </div>
+</body>
+
+</html>
